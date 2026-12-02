@@ -13,6 +13,7 @@ CREATE TABLE FILIAL (
   numero VARCHAR(20),
   bairro VARCHAR(100),
   cidade VARCHAR(100),
+  estado CHAR(2),
   cep VARCHAR(9),
   horario_abertura TIME,
   horario_fechamento TIME,
@@ -30,6 +31,7 @@ CREATE TABLE CLIENTE (
   numero VARCHAR(20),
   bairro VARCHAR(100),
   cidade VARCHAR(100),
+  estado CHAR(2),
   cep VARCHAR(9),
   data_cadastro DATE,
   status VARCHAR(30)
@@ -77,6 +79,7 @@ CREATE TABLE FORNECEDOR (
   numero VARCHAR(20),
   bairro VARCHAR(100),
   cidade VARCHAR(100),
+  estado CHAR(2),
   cep VARCHAR(9),
   status VARCHAR(30)
 ) ENGINE=InnoDB;
@@ -181,6 +184,7 @@ CREATE TABLE ENTREGA (
   numero VARCHAR(20),
   bairro VARCHAR(100),
   cidade VARCHAR(100),
+  estado CHAR(2),
   cep VARCHAR(9),
   data_entrega DATE,
   hora_entrega TIME,
